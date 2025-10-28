@@ -9,7 +9,7 @@ public class RotiBakarApp {
         System.out.println("1. Vanila  - Rp 10.000");
         System.out.println("2. Coklat  - Rp 12.000");
         System.out.println("3. Kacang  - Rp 11.000");
-        System.out.println("4. Ketan   - Rp 13.000");
+        System.out.println("4. manis   - Rp 13.000");
         System.out.println("-----------------------------------------");
 
         System.out.print("Pilih rasa (1/2/3/4): ");
@@ -35,7 +35,7 @@ public class RotiBakarApp {
                 harga = 11000;
             }
             case 4 -> {
-                rasa = "ketan";
+                rasa = "manis";
                 harga = 13000;
             }
             default -> {
