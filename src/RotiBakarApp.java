@@ -9,9 +9,10 @@ public class RotiBakarApp {
         System.out.println("1. Vanila  - Rp 10.000");
         System.out.println("2. Coklat  - Rp 12.000");
         System.out.println("3. Kacang  - Rp 11.000");
+        System.out.println("4. Ketan   - Rp 13.000");
         System.out.println("-----------------------------------------");
 
-        System.out.print("Pilih rasa (1/2/3): ");
+        System.out.print("Pilih rasa (1/2/3/4): ");
         int pilihan = input.nextInt();
 
         System.out.print("Masukkan jumlah pesanan: ");
@@ -32,6 +33,10 @@ public class RotiBakarApp {
             case 3 -> {
                 rasa = "Kacang";
                 harga = 11000;
+            }
+            case 4 -> {
+                rasa = "ketan";
+                harga = 13000;
             }
             default -> {
                 System.out.println("Pilihan tidak valid!");
